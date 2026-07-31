@@ -25,7 +25,15 @@ export default function App() {
   // Business Info State with localStorage persistence
   const [businessInfo, setBusinessInfo] = useState<BusinessInfo>(() => {
     const saved = localStorage.getItem('yamachita_business_info');
-    return saved ? JSON.parse(saved) : INITIAL_BUSINESS_INFO;
+    if (saved) {
+      const parsed = JSON.parse(saved);
+      if (parsed.whatsappNumber === '5514998765432') {
+        parsed.whatsappNumber = '5514996548205';
+        parsed.phoneDisplay = '(14) 99654-8205';
+      }
+      return parsed;
+    }
+    return INITIAL_BUSINESS_INFO;
   });
 
   // Menu Items State with localStorage persistence for owner edits

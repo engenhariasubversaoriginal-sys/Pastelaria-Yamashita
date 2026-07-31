@@ -11,19 +11,19 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ businessInfo }
   const whatsappUrl = generateGeneralWhatsappLink(businessInfo.whatsappNumber);
 
   return (
-    <section id="localizacao" className="py-16 md:py-24 bg-amber-50/70 dark:bg-stone-950/90 relative">
+    <section id="localizacao" className="py-16 md:py-24 bg-[#0A0A0A] text-white relative border-b border-white/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto space-y-3 mb-12">
-          <span className="text-amber-600 dark:text-amber-400 font-bold uppercase tracking-wider text-xs sm:text-sm bg-amber-100 dark:bg-amber-950/80 px-3.5 py-1 rounded-full border border-amber-300 dark:border-amber-800 inline-flex items-center gap-1.5">
-            <MapPin className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+        <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
+          <span className="text-amber-500 font-bold uppercase tracking-[0.3em] text-xs bg-amber-500/10 px-4 py-1.5 rounded-full border border-amber-500/20 inline-flex items-center gap-2">
+            <MapPin className="w-3.5 h-3.5 text-amber-500" />
             Localização e Contato
           </span>
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black font-serif text-stone-900 dark:text-white tracking-tight">
-            Venha Nos Visitar
-          </h1>
-          <p className="text-stone-600 dark:text-stone-300 text-base sm:text-lg">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-light text-white tracking-tight">
+            Venha nos <span className="italic font-bold text-amber-500">visitar</span>
+          </h2>
+          <p className="text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto font-sans">
             Esperamos por você e sua família em nosso espaço em Lençóis Paulista - SP.
           </p>
         </div>
@@ -34,14 +34,14 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ businessInfo }
           <div className="lg:col-span-5 space-y-6">
 
             {/* Address Card */}
-            <div className="bg-white dark:bg-stone-900 p-6 rounded-2xl border border-stone-200 dark:border-stone-800 shadow-lg space-y-4">
+            <div className="bg-[#141414] p-6 sm:p-8 rounded-2xl border border-white/10 shadow-xl space-y-5">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-amber-500/20 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-amber-500 text-black flex items-center justify-center shrink-0 font-bold shadow-lg shadow-amber-500/20">
                   <MapPin className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-serif font-bold text-lg text-stone-900 dark:text-white">Endereço Completo</h3>
-                  <p className="text-stone-700 dark:text-stone-300 text-sm mt-1 leading-relaxed">
+                  <h3 className="font-serif font-bold text-lg text-white">Endereço Completo</h3>
+                  <p className="text-zinc-400 text-sm mt-1 leading-relaxed">
                     {businessInfo.address}, {businessInfo.neighborhood}<br />
                     {businessInfo.city} - {businessInfo.state}<br />
                     CEP: {businessInfo.zipCode}
@@ -49,12 +49,12 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ businessInfo }
                 </div>
               </div>
 
-              <div className="pt-3 border-t border-stone-100 dark:border-stone-800 flex gap-2">
+              <div className="pt-4 border-t border-white/10 flex gap-2">
                 <a
                   href={businessInfo.googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 py-2.5 px-3 bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold text-xs rounded-xl text-center flex items-center justify-center gap-1.5 transition-colors"
+                  className="flex-1 py-3 px-3 bg-amber-500 hover:bg-amber-600 text-black font-bold text-xs uppercase tracking-wider rounded-xl text-center flex items-center justify-center gap-1.5 transition-colors shadow-md"
                 >
                   <Navigation className="w-3.5 h-3.5" />
                   <span>Google Maps</span>
@@ -63,7 +63,7 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ businessInfo }
                   href={businessInfo.wazeUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 py-2.5 px-3 bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs rounded-xl text-center flex items-center justify-center gap-1.5 transition-colors"
+                  className="flex-1 py-3 px-3 bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs uppercase tracking-wider rounded-xl text-center flex items-center justify-center gap-1.5 transition-colors shadow-md"
                 >
                   <ExternalLink className="w-3.5 h-3.5" />
                   <span>Waze Rota</span>
@@ -72,21 +72,21 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ businessInfo }
             </div>
 
             {/* Hours Card */}
-            <div className="bg-white dark:bg-stone-900 p-6 rounded-2xl border border-stone-200 dark:border-stone-800 shadow-lg space-y-4">
+            <div className="bg-[#141414] p-6 sm:p-8 rounded-2xl border border-white/10 shadow-xl space-y-4">
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-emerald-500/20 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0 border border-amber-500/30">
                   <Clock className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-serif font-bold text-lg text-stone-900 dark:text-white">Horário de Funcionamento</h3>
-                  <div className="space-y-1.5 text-xs sm:text-sm text-stone-700 dark:text-stone-300 mt-2">
+                  <h3 className="font-serif font-bold text-lg text-white">Horário de Funcionamento</h3>
+                  <div className="space-y-1.5 text-xs sm:text-sm text-zinc-300 mt-2">
                     <p className="flex justify-between items-center font-medium">
                       <span>{businessInfo.hours.weekdays}</span>
                     </p>
                     <p className="flex justify-between items-center font-medium">
                       <span>{businessInfo.hours.weekend}</span>
                     </p>
-                    <p className="text-stone-400 text-xs italic pt-1">
+                    <p className="text-zinc-500 text-xs italic pt-1">
                       * Segunda-feira: Fechado para descanso da equipe.
                     </p>
                   </div>
@@ -95,13 +95,13 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ businessInfo }
             </div>
 
             {/* Phone & WhatsApp Card */}
-            <div className="bg-stone-900 text-white p-6 rounded-2xl border border-stone-800 shadow-xl space-y-4">
+            <div className="bg-[#141414] text-white p-6 sm:p-8 rounded-2xl border border-amber-500/30 shadow-2xl space-y-4">
               <div className="flex items-center justify-between">
                 <div>
-                  <span className="text-amber-400 text-xs font-bold uppercase tracking-wider">Atendimento Rápido</span>
-                  <h4 className="font-serif font-bold text-xl">{businessInfo.phoneDisplay}</h4>
+                  <span className="text-amber-500 text-xs font-bold uppercase tracking-[0.2em]">Atendimento Rápido</span>
+                  <h4 className="font-serif font-bold text-xl text-white mt-1">{businessInfo.phoneDisplay}</h4>
                 </div>
-                <div className="w-12 h-12 rounded-2xl bg-emerald-500 text-stone-950 flex items-center justify-center font-black">
+                <div className="w-12 h-12 rounded-2xl bg-amber-500 text-black flex items-center justify-center font-black shadow-lg shadow-amber-500/20">
                   <Phone className="w-6 h-6" />
                 </div>
               </div>
@@ -110,17 +110,17 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ businessInfo }
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm rounded-xl flex items-center justify-center gap-2 shadow-lg transition-all"
+                className="w-full py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl flex items-center justify-center gap-2 shadow-lg transition-all"
               >
                 <MessageCircle className="w-5 h-5 fill-white text-emerald-600" />
-                <span>Conversar e Pedir via WhatsApp</span>
+                <span>Conversar no WhatsApp</span>
               </a>
             </div>
 
           </div>
 
           {/* Right Column: Google Maps iFrame Container */}
-          <div className="lg:col-span-7 h-[420px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl border-2 border-stone-200 dark:border-stone-800 relative bg-stone-900">
+          <div className="lg:col-span-7 h-[420px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl border border-white/10 relative bg-[#141414]">
             {/* Embedded Google Maps iframe centered on Lençóis Paulista - SP */}
             <iframe
               title="Mapa Pastelaria Yamachita Lençóis Paulista SP"
@@ -131,16 +131,16 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ businessInfo }
               allowFullScreen={false}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="w-full h-full filter saturate-110"
+              className="w-full h-full filter saturate-110 opacity-85 hover:opacity-100 transition-opacity"
             ></iframe>
 
             {/* Custom Map Pin Overlay Card */}
-            <div className="absolute top-4 left-4 bg-stone-900/90 backdrop-blur-md p-3.5 rounded-2xl border border-amber-500/40 shadow-xl max-w-xs text-xs text-stone-200">
-              <div className="font-serif font-bold text-sm text-white flex items-center gap-1.5">
+            <div className="absolute top-4 left-4 bg-[#0A0A0A]/95 backdrop-blur-md p-4 rounded-2xl border border-amber-500/30 shadow-xl max-w-xs text-xs text-zinc-300">
+              <div className="font-serif font-bold text-sm text-white flex items-center gap-2">
                 <span className="w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse"></span>
                 Pastelaria Yamachita
               </div>
-              <p className="text-stone-400 text-[11px] mt-0.5">
+              <p className="text-zinc-400 text-[11px] mt-1">
                 Lençóis Paulista - SP • Estacionamento fácil na porta
               </p>
             </div>

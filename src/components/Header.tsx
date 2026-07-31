@@ -178,7 +178,7 @@ export const Header: React.FC<HeaderProps> = ({
                 <span>Pedir no WhatsApp</span>
               </a>
               <div className="text-center text-xs text-stone-500 mt-1">
-                Lençóis Paulista - SP • (14) 99876-5432
+                Lençóis Paulista - SP • {businessInfo.phoneDisplay}
               </div>
             </div>
           </div>

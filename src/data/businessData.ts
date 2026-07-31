@@ -6,8 +6,8 @@ import portionImg from '../assets/images/portion_fries_mandioca_1785456227568.jp
 
 export const INITIAL_BUSINESS_INFO: BusinessInfo = {
   name: 'Pastelaria Yamachita',
-  whatsappNumber: '5514998765432', // Customer editable
-  phoneDisplay: '(14) 99876-5432',
+  whatsappNumber: '5514996548205', // Customer editable
+  phoneDisplay: '(14) 99654-8205',
   address: 'Rua Ignácio Anselmo, 120',
   neighborhood: 'Centro',
   city: 'Lençóis Paulista',

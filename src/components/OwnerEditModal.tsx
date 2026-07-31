@@ -96,7 +96,7 @@ export const OwnerEditModal: React.FC<OwnerEditModalProps> = ({
                   onChange={(e) => setFormData({ ...formData, whatsappNumber: e.target.value })}
                   className="w-full bg-stone-800 border border-stone-700 rounded-xl p-2.5 text-white font-mono focus:outline-none focus:border-amber-500"
                 />
-                <span className="text-[11px] text-stone-500">Ex: 5514998765432</span>
+                <span className="text-[11px] text-stone-500">Ex: 5514996548205</span>
               </div>
 
               <div>

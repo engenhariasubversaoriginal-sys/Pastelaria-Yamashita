@@ -12,30 +12,31 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ businessInfo }) => {
   const whatsappUrl = generateGeneralWhatsappLink(businessInfo.whatsappNumber);
 
   return (
-    <section className="relative py-16 md:py-24 bg-gradient-to-br from-stone-950 via-stone-900 to-amber-950 text-white overflow-hidden">
+    <section className="relative py-16 md:py-24 bg-[#0A0A0A] text-white overflow-hidden border-b border-white/10">
       {/* Background Image Effect */}
-      <div className="absolute inset-0 opacity-20 z-0">
+      <div className="absolute inset-0 opacity-15 z-0">
         <img
           src={fillingImg}
           alt="Pastel Yamachita recheado"
           className="w-full h-full object-cover"
           referrerPolicy="no-referrer"
         />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0A0A0A] via-[#0A0A0A]/80 to-[#0A0A0A]"></div>
       </div>
 
       <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
 
-        <div className="inline-flex items-center gap-2 bg-amber-500/20 text-amber-300 px-4 py-1.5 rounded-full border border-amber-500/40 text-xs font-bold uppercase tracking-wider backdrop-blur-md">
-          <Flame className="w-4 h-4 text-amber-400" />
+        <div className="inline-flex items-center gap-2 bg-amber-500/10 text-amber-500 px-4 py-1.5 rounded-full border border-amber-500/20 text-xs font-bold uppercase tracking-[0.3em] backdrop-blur-md">
+          <Flame className="w-4 h-4 text-amber-500" />
           <span>Frito na hora para você</span>
         </div>
 
-        <h2 className="text-3xl sm:text-5xl lg:text-6xl font-black font-serif tracking-tight text-white leading-tight">
-          Está com vontade de um pastel de verdade?
+        <h2 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-light tracking-tight text-white leading-tight">
+          Vontade de um <span className="italic font-bold text-amber-500">pastel de verdade</span>?
         </h2>
 
-        <p className="text-stone-300 text-lg sm:text-2xl max-w-3xl mx-auto font-sans font-light leading-relaxed">
-          "Faça seu pedido agora e experimente o sabor e a qualidade da Pastelaria Yamachita."
+        <p className="text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto font-sans leading-relaxed">
+          Faça seu pedido agora no WhatsApp e receba os pastéis mais crocantes e recheados de Lençóis Paulista.
         </p>
 
         <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -43,16 +44,16 @@ export const CtaSection: React.FC<CtaSectionProps> = ({ businessInfo }) => {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-emerald-500 hover:bg-emerald-600 text-stone-950 font-black text-lg sm:text-xl py-4 px-9 rounded-2xl shadow-2xl shadow-emerald-500/30 hover:scale-105 active:scale-95 transition-all group"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm uppercase tracking-wider py-4 px-9 rounded-xl shadow-2xl shadow-emerald-600/20 hover:scale-105 active:scale-95 transition-all group"
           >
-            <MessageCircle className="w-7 h-7 fill-stone-950 text-emerald-500 group-hover:rotate-12 transition-transform" />
+            <MessageCircle className="w-6 h-6 fill-white text-emerald-600 group-hover:rotate-12 transition-transform" />
             <span>Pedir Pelo WhatsApp</span>
           </a>
         </div>
 
-        <div className="flex items-center justify-center gap-6 text-xs text-stone-400 pt-4">
-          <span className="flex items-center gap-1.5">
-            <Sparkles className="w-3.5 h-3.5 text-amber-400" /> Atendimento Ágil
+        <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6 text-xs text-zinc-500 pt-4 font-sans">
+          <span className="flex items-center gap-1.5 text-zinc-400">
+            <Sparkles className="w-3.5 h-3.5 text-amber-500" /> Atendimento Ágil
           </span>
           <span>•</span>
           <span>Lençóis Paulista - SP</span>
