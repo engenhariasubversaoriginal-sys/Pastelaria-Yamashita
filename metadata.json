@@ -1,0 +1,6 @@
+{
+  "name": "Pastelaria Yamachita",
+  "description": "Site profissional, moderno e responsivo para a Pastelaria Yamachita em Lençóis Paulista - SP com cardápio completo, fotos e pedidos via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
